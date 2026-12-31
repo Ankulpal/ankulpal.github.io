@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ankul Pal • Developer &amp; Product Builder</title>
+<meta name="description" content="Ankul Pal, freelance developer in Bhopal. Explore instantHook, FleetWala, LeadGen AI and websites for local businesses.">
+<meta name="theme-color" content="#050711"><link rel="stylesheet" href="style.css">
+<link rel="icon" href="ap.svg" type="image/svg+xml">
+<link rel="canonical" href="https://ankulpal.github.io/">
+<meta property="og:type" content="website"><meta property="og:title" content="Ankul Pal • Developer &amp; Product Builder">
+<meta property="og:description" content="Explore my 3D portfolio of booking, hiring and lead research projects. Based in Bhopal, India.">
+<meta property="og:image" content="https://ankulpal.github.io/sky.webp">
+<meta property="og:url" content="https://ankulpal.github.io/">
+<meta name="author" content="Ankul Pal">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="ap" viewBox="0 0 70 44"><path fill="currentColor" fill-rule="evenodd" d="M0 42 24 2h11l6 40H29l-1.1-8H17l-4.5 8zm21-17h6l-.9-9z M39 2h19c19 0 13 27-4 27h-4l-2 13h-4L41 21l2-2h9c6 0 9-7 4-7H40z"/></symbol>
+<symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><ellipse cx="12" cy="12" rx="12.3" ry="3.6" transform="rotate(-35 12 12)"/></symbol>
+<symbol id="spin" viewBox="0 0 24 24"><path d="M5 16c-8-5-1-10 7-10 12 0 16 10-1 11m3-4-4 4 4 4"/></symbol></svg>
+<main id="home">
+<div class="skyline">
+<div class="sky"></div>
+<header class="wrap"><a class="brand" href="#home"><svg aria-hidden="true"><use href="#ap"/></svg><span>Ankul Pal</span></a>
+<nav><a href="#home" class="here">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a></nav>
+<div class="tools"><button class="sound" aria-label="Pause motion" title="Pause motion" aria-pressed="false"><svg class="ico"><path d="M8 5v14M16 5v14" stroke-width="3"/></svg></button>
+<button class="outline" data-contact>Let’s talk <svg class="ico"><use href="#out"/></svg></button>
+<button id="menu" aria-expanded="false" aria-label="Toggle menu"><svg class="ico"><path d="M3 7h18M3 16h18"/></svg></button></div></header>
+<section class="wrap hero">
+<div class="intro"><div class="status"><i></i><span id="avail">Available for freelance</span></div>
+<h1>Ankul Pal<span>.</span></h1>
+<h2>Developer <em>&amp;</em> Product Builder</h2>
+<p>I build websites, apps and automation tools that help local businesses run more smoothly.</p>
+<div class="actions"><a class="cta" href="#work">Explore work <svg class="ico"><use href="#down"/></svg></a><a class="secondary" href="#about">About me <svg class="ico"><use href="#out"/></svg></a></div>
+<div class="location"><svg class="ico"><use href="#location"/></svg>Bhopal, India <b></b><time></time></div></div>
+<div class="orbitField"><canvas id="space" aria-hidden="true"></canvas>
+<div class="meteor"></div>
+<button class="character" aria-label="Meet Ankul and see his original portrait"><img src="avatar.webp" alt="Illustrated space explorer inspired by Ankul, coding on an asteroid" draggable="false" fetchpriority="high"></button>
+</div>
+</section>
+<div class="wrap featured" id="work">
+<div class="sectionhead"><h2>Featured projects</h2><span class="line"></span><button id="browse">View all work <svg class="ico"><use href="#out"/></svg></button></div>
+<div id="projects"></div>
+</div></div>
+<section class="wrap story" id="case">
+<div class="stage"><div class="rings"></div><span class="overline"><svg class="ico"><use href="#orbit"/></svg> 3D viewer</span>
+<button id="expand" aria-label="Enlarge model" title="Enlarge model"><svg class="ico"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m12-6v6h-6"/></svg></button>
+<div id="graphic"></div><div class="modelTools"><button id="leftSpin" aria-label="Turn left">←</button><button id="autoSpin"><svg class="ico"><use href="#spin"/></svg><span>Spin model</span></button><button id="rightSpin" aria-label="Turn right">→</button></div>
+</div>
+<div class="caseCopy"><div class="pager"><button aria-label="Previous project" id="prev">←</button><span id="pageNo"></span><button aria-label="Next project" id="next">→</button></div>
+<div id="copy" aria-live="polite"></div>
+</div>
+</section>
+<section class="wrap about" id="about">
+<div class="bio"><span class="overline">Behind the projects</span><h2>Hi, I’m Ankul<span>.</span></h2>
+<p>I’m a B.Tech student at IES University in Bhopal. I study computer science with a focus on AI and machine learning.</p><p>I started instantHook with a simple question. Could I get a haircut without waiting at the shop? Building it meant thinking about both the customer’s journey and the barber’s day.</p>
+<div class="tags"><span>Python</span><span>SQL</span><span>HTML &amp; CSS</span><span>Java basics</span><span>Learning AI/ML</span></div></div>
+<div class="personal"><button class="card" aria-pressed="false" aria-label="Flip portrait card"><span class="badge"><span class="front"><span class="idtop"><svg><use href="#ap"/></svg> BHOPAL &nbsp; / &nbsp; IN</span><span class="real"><img src="portrait.webp" alt="Ankul Pal outdoors in the hills" loading="lazy" draggable="false"></span><strong>Ankul Pal<span>.</span></strong><span class="idfoot">DEVELOPER <b></b></span></span>
+<span class="back"><svg><use href="#ap"/></svg><strong>What I’m learning</strong><span>Python and SQL for working with data. Maths and statistics to understand how machine learning models make predictions.</span><span class="idfoot">IES UNIVERSITY &nbsp; / &nbsp; INDIA</span></span></span></button>
+<button id="turn"><svg class="ico"><use href="#spin"/></svg> Flip my card</button></div>
+</section>
+<section class="wrap services" id="services"><div><span class="overline">Services</span><h2>What I can build<br>for you<span>.</span></h2></div>
+<div class="offers">
+<details open><summary>Websites &amp; landing pages</summary><p>A mobile-friendly site where customers can see your services, find directions, call or book a visit.</p></details>
+<details><summary>App prototypes &amp; dashboards</summary><p>Test a booking, hiring or sales idea with working screens for customers and staff.</p></details>
+<details><summary>Workflow automation</summary><p>Connect an enquiry form to a dashboard and set up email notifications with your chosen provider.</p></details>
+<details><summary>Facebook Ads</summary><p>Set up and run Facebook campaigns for a service, product or local business.</p></details>
+</div></section>
+<footer><div class="wrap"><h2>Have a project in mind<span>?</span></h2><button class="cta" data-contact>Let’s talk <svg class="ico"><use href="#out"/></svg></button><a href="#home">Back to top ↑</a></div></footer>
+</main>
+<dialog aria-labelledby="panel-title"><button class="close" aria-label="Close"><svg class="ico"><use href="#x"/></svg></button><article></article></dialog>
+<script src="work.js"></script><script src="app.js"></script></body></html>

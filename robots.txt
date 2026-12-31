@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ankulpal.github.io/sitemap.xml

@@ -94,13 +94,15 @@ function select(i,scroll=false){
  index=(i+total)%total;
  const p=data.projects[index],copy=$('#copy');
  copy.replaceChildren();$('#pageNo').textContent=String(index+1).padStart(2,'0')+' / '+String(total).padStart(2,'0');
- $$('.project').forEach((b,j)=>{b.classList.toggle('active',j===index);b.setAttribute('aria-pressed',String(j===index))});
+ $$('.project').forEach((b,j)=>{b.classList.toggle('active',j===index);if(j===index)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
  $('.stage').style.setProperty('--accent',badge(p));
  el(copy,'div',p.stage,'overline');el(copy,'h2',p.title);el(copy,'h3',p.line);
  el(copy,'p',p.detail);
  if(p.photo){const cover=el(copy,'img','');cover.alt=p.title+' cover';cover.src=p.photo}
  if(p.stack){let tags=el(copy,'div','','tags');p.stack.split(/[·,]/).filter(Boolean).forEach(t=>el(tags,'span',t.trim()))}
  if(p.url){let a=el(copy,'a','Visit project','archive');a.href=p.url;a.target='_blank';a.rel='noopener noreferrer';icon(a,'out')}
+ const study=el(copy,'a','Read case study','archive');
+ study.href=$$('.project')[index].href;icon(study,'out');
  const discuss=el(copy,'button','Discuss a similar project','archive');icon(discuss,'out');discuss.onclick=()=>contact(p.title);
  if(scroll||prepared){prepared=true;mount(p)}else assign(p);
  if(scroll){scrollToEl('#case');$('#case').focus({preventScroll:true})}
@@ -126,13 +128,14 @@ function display(d){
  data=d;
  if(!d.available){$('#avail').textContent='Freelance developer';$('.status i').hidden=true}
  if(!data.projects.length){$('#case').hidden=true;$('.sectionhead h2').textContent='Project archive'}
- data.projects.slice(0,4).forEach((p,i)=>{
-  const b=el($('#projects'),'button','','project');b.style.setProperty('--accent',badge(p));
-  const img=el(b,'img','',p.photo?'mini photo':'mini');img.src=p.photo||mini(p);img.alt='';
-  const description=el(b,'span','','text');el(description,'strong',p.title);el(description,'small',p.type);icon(b,'out');
-  b.onclick=()=>select(i,true);
+ $$('.project').forEach((card,i)=>{
+  card.onclick=e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button!==0)return;
+   e.preventDefault();select(i,true);
+  };
  });
- select(0);
+ const requested=[...$$('.project')].findIndex(a=>a.getAttribute('href').split('/')[2]===location.hash.slice(1));
+ select(requested<0?0:requested,requested>=0);
  new IntersectionObserver(([e])=>{if(e.isIntersecting&&data.projects.length&&!prepared){prepared=true;mount(data.projects[index])}else if(!e.isIntersecting)resetSpin()},{rootMargin:'55px'}).observe($('#case'))
 }
 display(portfolio);

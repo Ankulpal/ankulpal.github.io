@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ankulpal.github.io/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ankulpal.github.io/</loc></url>
+  <url><loc>https://ankulpal.github.io/workflow-automation/</loc></url>
+  <url><loc>https://ankulpal.github.io/projects/instanthook/</loc></url>
+  <url><loc>https://ankulpal.github.io/projects/fleetwala/</loc></url>
+  <url><loc>https://ankulpal.github.io/projects/leadgen-ai/</loc></url>
+  <url><loc>https://ankulpal.github.io/projects/skin-clinic/</loc></url>
+</urlset>
